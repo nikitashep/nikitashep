@@ -20,7 +20,7 @@
 
 | #  | Track | Feat. |
 |:--:|---|---|
-| 01 | **[yOdin](https://github.com/nikitashep/yOdin)** *(feat. [OnlyMaxon](https://github.com/OnlyMaxon))* — a social app for expat communities in 27 languages, built as a duo | TypeScript · React Native · Firebase |
+| 01 | **[yOdin](https://github.com/nikitashep/yOdin)** *(feat. [OnlyMaxon](https://github.com/OnlyMaxon))* — a social app for expat communities, built as a duo | TypeScript · React Native · Firebase |
 | 02 | **Lock The Doors** — security rules, Google / Apple / Microsoft sign-in, anti-impersonation | Firestore Rules · Cloud Functions |
 | 03 | **Three Strikes** — report review and escalating bans, 3 → 7 → 30 days | Node.js · GCP |
 | 04 | **Uni Sessions** — cybersecurity, networks, distributed systems | Java · Python · Linux · Cisco |
