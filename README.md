@@ -6,6 +6,7 @@
 
 ![Rewinds](https://komarev.com/ghpvc/?username=nikitashep&color=FFE600&style=for-the-badge&label=%F0%9F%93%BC+TAPE+REWINDS)
 
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-0d0d0d?style=for-the-badge&logo=linkedin&logoColor=FFE600)](https://www.linkedin.com/in/mykyta-shepelenko-42771b455)
 [![Email](https://img.shields.io/badge/DROP%20A%20LINE-0d0d0d?style=for-the-badge&logo=gmail&logoColor=FFE600)](mailto:nikitashep21@gmail.com)
 [![yOdin](https://img.shields.io/badge/NOW%20PLAYING-yOdin-FF2E63?style=for-the-badge&labelColor=0d0d0d)](https://github.com/nikitashep/yOdin)
 
